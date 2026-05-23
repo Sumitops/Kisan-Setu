@@ -116,7 +116,7 @@ templates/    → Thymeleaf UI pages
 
 ## 👨‍💻 Developed By
 
-**Udit Thapak**
+**Sumit Prajapati**
 
 ---
 
